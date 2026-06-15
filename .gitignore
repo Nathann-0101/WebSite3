@@ -1,0 +1,15 @@
+# --- BACKEND (C#) ---
+# Oculta el archivo con tus contraseñas reales de la base de datos y JWT
+**/appsettings.Development.json
+**/appsettings.json
+
+# Oculta carpetas de compilación que C# crea automáticamente y pesan mucho
+**/bin/
+**/obj/
+**/.vs/
+
+# --- FRONTEND (React/Vite) ---
+# Oculta los miles de archivos de librerías que Vite descarga
+**/node_modules/
+**/dist/
+**/.env.local
